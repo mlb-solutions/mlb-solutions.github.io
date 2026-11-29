@@ -1,0 +1,13 @@
+/* The app's "Wave" palette: deep blue and gold on cream, or on navy in the dark. */
+:root { color-scheme: light dark; --bg: #f7f1e3; --fg: #1a1c22; --muted: #48453a; --primary: #1e3f7d; --gold: #d9a11e; --on-gold: #2e2000; }
+@media (prefers-color-scheme: dark) { :root { --bg: #0e1526; --fg: #e4e6ee; --muted: #c5cad8; --primary: #aec6ff; --gold: #f0c25a; --on-gold: #3a2a00; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 3rem 1rem 2rem; }
+h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 .25rem; color: var(--primary); }
+h2 { font-size: 1.15rem; margin-top: 2.5rem; color: var(--primary); }
+a { color: var(--primary); }
+li { margin-bottom: .5rem; }
+.lead { color: var(--muted); font-size: 1.15rem; margin-top: 0; }
+.badge { display: inline-block; margin: .5rem 0 0; padding: .6rem 1.2rem; border-radius: 999px; background: var(--gold); color: var(--on-gold); font-weight: 700; }
+footer { margin-top: 3rem; color: var(--muted); font-size: .9rem; }
