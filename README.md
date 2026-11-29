@@ -15,6 +15,7 @@ Source of [mlb-solutions.github.io](https://mlb-solutions.github.io/), the publi
 | `/bridgle/s.html` | Bridgle challenge link, same mechanism as Warmer |
 | `/.well-known/assetlinks.json` | Android App Links verification for both apps |
 | `/app-ads.txt` | AdMob seller authorization |
+| `/language-learner-helper/` | Vocab landing page |
 | `/language-learner-helper/privacy.html` | Vocab privacy policy |
 | `/decks/index.json`, `/decks/<id>.json` | Deck catalog the Vocab app downloads |
 
