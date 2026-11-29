@@ -1,0 +1,29 @@
+[
+  {
+    "id": "bulgarian-first-words",
+    "name": "Bulgarian first words",
+    "description": "Greetings, people, food and everyday things for a first week in Bulgarian.",
+    "sourceLang": "en",
+    "targetLang": "bg",
+    "cardCount": 30,
+    "version": 1
+  },
+  {
+    "id": "spanish-first-words",
+    "name": "Spanish first words",
+    "description": "Greetings, people, food and everyday things for a first week in Spanish.",
+    "sourceLang": "en",
+    "targetLang": "es",
+    "cardCount": 30,
+    "version": 1
+  },
+  {
+    "id": "german-first-words",
+    "name": "German first words",
+    "description": "Greetings, people, food and everyday things for a first week in German.",
+    "sourceLang": "en",
+    "targetLang": "de",
+    "cardCount": 30,
+    "version": 1
+  }
+]

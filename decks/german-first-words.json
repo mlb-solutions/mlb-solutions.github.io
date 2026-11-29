@@ -1,0 +1,122 @@
+[
+  {
+    "front": "hello",
+    "back": "hallo"
+  },
+  {
+    "front": "good morning",
+    "back": "guten Morgen"
+  },
+  {
+    "front": "good evening",
+    "back": "guten Abend"
+  },
+  {
+    "front": "goodbye",
+    "back": "auf Wiedersehen"
+  },
+  {
+    "front": "please",
+    "back": "bitte"
+  },
+  {
+    "front": "thank you",
+    "back": "danke"
+  },
+  {
+    "front": "yes",
+    "back": "ja"
+  },
+  {
+    "front": "no",
+    "back": "nein"
+  },
+  {
+    "front": "sorry",
+    "back": "Entschuldigung"
+  },
+  {
+    "front": "water",
+    "back": "das Wasser"
+  },
+  {
+    "front": "bread",
+    "back": "das Brot"
+  },
+  {
+    "front": "milk",
+    "back": "die Milch"
+  },
+  {
+    "front": "coffee",
+    "back": "der Kaffee"
+  },
+  {
+    "front": "apple",
+    "back": "der Apfel"
+  },
+  {
+    "front": "house",
+    "back": "das Haus"
+  },
+  {
+    "front": "room",
+    "back": "das Zimmer"
+  },
+  {
+    "front": "book",
+    "back": "das Buch"
+  },
+  {
+    "front": "friend",
+    "back": "der Freund"
+  },
+  {
+    "front": "family",
+    "back": "die Familie"
+  },
+  {
+    "front": "mother",
+    "back": "die Mutter"
+  },
+  {
+    "front": "father",
+    "back": "der Vater"
+  },
+  {
+    "front": "child",
+    "back": "das Kind"
+  },
+  {
+    "front": "day",
+    "back": "der Tag"
+  },
+  {
+    "front": "night",
+    "back": "die Nacht"
+  },
+  {
+    "front": "today",
+    "back": "heute"
+  },
+  {
+    "front": "tomorrow",
+    "back": "morgen"
+  },
+  {
+    "front": "big",
+    "back": "groß"
+  },
+  {
+    "front": "small",
+    "back": "klein"
+  },
+  {
+    "front": "good",
+    "back": "gut"
+  },
+  {
+    "front": "street",
+    "back": "die Straße"
+  }
+]
