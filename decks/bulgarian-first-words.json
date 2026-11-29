@@ -1,0 +1,122 @@
+[
+  {
+    "front": "hello",
+    "back": "здравей"
+  },
+  {
+    "front": "good morning",
+    "back": "добро утро"
+  },
+  {
+    "front": "good evening",
+    "back": "добър вечер"
+  },
+  {
+    "front": "goodbye",
+    "back": "довиждане"
+  },
+  {
+    "front": "please",
+    "back": "моля"
+  },
+  {
+    "front": "thank you",
+    "back": "благодаря"
+  },
+  {
+    "front": "yes",
+    "back": "да"
+  },
+  {
+    "front": "no",
+    "back": "не"
+  },
+  {
+    "front": "sorry",
+    "back": "извинявай"
+  },
+  {
+    "front": "water",
+    "back": "вода"
+  },
+  {
+    "front": "bread",
+    "back": "хляб"
+  },
+  {
+    "front": "milk",
+    "back": "мляко"
+  },
+  {
+    "front": "coffee",
+    "back": "кафе"
+  },
+  {
+    "front": "apple",
+    "back": "ябълка"
+  },
+  {
+    "front": "house",
+    "back": "къща"
+  },
+  {
+    "front": "room",
+    "back": "стая"
+  },
+  {
+    "front": "book",
+    "back": "книга"
+  },
+  {
+    "front": "friend",
+    "back": "приятел"
+  },
+  {
+    "front": "family",
+    "back": "семейство"
+  },
+  {
+    "front": "mother",
+    "back": "майка"
+  },
+  {
+    "front": "father",
+    "back": "баща"
+  },
+  {
+    "front": "child",
+    "back": "дете"
+  },
+  {
+    "front": "day",
+    "back": "ден"
+  },
+  {
+    "front": "night",
+    "back": "нощ"
+  },
+  {
+    "front": "today",
+    "back": "днес"
+  },
+  {
+    "front": "tomorrow",
+    "back": "утре"
+  },
+  {
+    "front": "big",
+    "back": "голям"
+  },
+  {
+    "front": "small",
+    "back": "малък"
+  },
+  {
+    "front": "good",
+    "back": "добър"
+  },
+  {
+    "front": "street",
+    "back": "улица"
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "front": "hello",
+    "back": "hola"
+  },
+  {
+    "front": "good morning",
+    "back": "buenos días"
+  },
+  {
+    "front": "good night",
+    "back": "buenas noches"
+  },
+  {
+    "front": "goodbye",
+    "back": "adiós"
+  },
+  {
+    "front": "please",
+    "back": "por favor"
+  },
+  {
+    "front": "thank you",
+    "back": "gracias"
+  },
+  {
+    "front": "yes",
+    "back": "sí"
+  },
+  {
+    "front": "no",
+    "back": "no"
+  },
+  {
+    "front": "sorry",
+    "back": "lo siento"
+  },
+  {
+    "front": "water",
+    "back": "agua"
+  },
+  {
+    "front": "bread",
+    "back": "pan"
+  },
+  {
+    "front": "milk",
+    "back": "leche"
+  },
+  {
+    "front": "coffee",
+    "back": "café"
+  },
+  {
+    "front": "apple",
+    "back": "manzana"
+  },
+  {
+    "front": "house",
+    "back": "casa"
+  },
+  {
+    "front": "room",
+    "back": "habitación"
+  },
+  {
+    "front": "book",
+    "back": "libro"
+  },
+  {
+    "front": "friend",
+    "back": "amigo"
+  },
+  {
+    "front": "family",
+    "back": "familia"
+  },
+  {
+    "front": "mother",
+    "back": "madre"
+  },
+  {
+    "front": "father",
+    "back": "padre"
+  },
+  {
+    "front": "child",
+    "back": "niño"
+  },
+  {
+    "front": "day",
+    "back": "día"
+  },
+  {
+    "front": "night",
+    "back": "noche"
+  },
+  {
+    "front": "today",
+    "back": "hoy"
+  },
+  {
+    "front": "tomorrow",
+    "back": "mañana"
+  },
+  {
+    "front": "big",
+    "back": "grande"
+  },
+  {
+    "front": "small",
+    "back": "pequeño"
+  },
+  {
+    "front": "good",
+    "back": "bueno"
+  },
+  {
+    "front": "street",
+    "back": "calle"
+  }
+]
