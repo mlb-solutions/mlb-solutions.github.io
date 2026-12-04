@@ -27,10 +27,15 @@ stores your data.</p>
 
 <h2>Translation, speech and dictionary</h2>
 <ul>
-  <li><strong>Translation</strong> uses Google ML Kit on-device translation. The text you
-  translate is processed on your device, unless you ask for an online translation (see
-  below). The app downloads the language models it needs from Google when you choose a
-  language.</li>
+  <li><strong>Translation:</strong> while you are connected, the text to translate (what you
+  type or say, words you pick from a sentence, and text you send to the app from other apps)
+  and its two languages are sent to MyMemory, a translation service run by Translated
+  (<a href="https://mymemory.translated.net/terms-and-conditions">its terms</a>). That service
+  states that it stores the segments it receives for a long time and may use them to improve its
+  services. Do not translate private or confidential text while connected. Without a
+  connection, or when the service cannot be used, the text is translated on your device with
+  Google ML Kit, and the app marks the result as offline. The app downloads the language models
+  for that from Google.</li>
   <li><strong>Text to speech</strong> uses the speech engine installed on your device.</li>
   <li><strong>Voice input</strong> uses the speech recognition service on your device. Depending
   on your device and settings, the audio may be processed by that service (for example by Google).
@@ -44,11 +49,6 @@ stores your data.</p>
   is sent to these services, which are run by the Wikimedia Foundation. Answers about meanings
   are cached on your device; a picture is stored on your device only if you choose to save it
   with a card.</li>
-  <li><strong>Better translation (online):</strong> only when you tap this button, the text on
-  screen and its two languages are sent to MyMemory, a translation service run by Translated
-  (<a href="https://mymemory.translated.net/terms-and-conditions">its terms</a>). That service
-  states that it stores the segments it receives for a long time and may use them to improve its
-  services. Do not use the button for private or confidential text.</li>
   <li><strong>Selected text from other apps:</strong> if you choose "Add to deck"
   from the text selection menu or the Share menu, the app receives only the text you selected,
   and only at that moment.</li>
