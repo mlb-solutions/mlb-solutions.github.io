@@ -11,11 +11,11 @@
 <main>
   <h1>A friend challenged you</h1>
   <p>Build a bridge of words between the same two cliffs, then see their bridge beneath yours.</p>
-  <a id="play" class="button" href="https://play.google.com/store/apps/details?id=com.lyudmil.bridgle.app">Install Bridgle</a>
+  <a id="play" class="button" href="https://play.google.com/store/apps/details?id=com.bridgle.app">Install Bridgle</a>
   <p class="muted">After installing, open the game and the challenge starts automatically.</p>
 </main>
 <script>
-  var PACKAGE = "com.lyudmil.bridgle.app";
+  var PACKAGE = "com.bridgle.app";
   var payload = location.search.replace(/^\?/, "");
   var url = "https://play.google.com/store/apps/details?id=" + PACKAGE +
     (payload ? "&referrer=" + encodeURIComponent(payload) : "");
