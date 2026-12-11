@@ -12,7 +12,7 @@
     "target": {
       "namespace": "android_app",
       "package_name": "com.bridgle.app",
-      "sha256_cert_fingerprints": ["REPLACE_WITH_PLAY_APP_SIGNING_SHA256"]
+      "sha256_cert_fingerprints": ["0C:62:CC:F6:09:7E:01:7F:30:BB:D9:90:BB:09:56:B4:D9:0E:03:66:20:A7:3E:09:15:AE:FB:68:AE:A5:6E:F0"]
     }
   }
 ]
